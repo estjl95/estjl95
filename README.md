@@ -1,6 +1,6 @@
 # José Estácio
 
-Programação em Python, análise de dados, Machine Learning e pequenos projetos de backend.  
+Programação em Python, Java e C#; análise de dados, Machine Learning e pequenos projetos de backend.  
 Trabalho com simplicidade, clareza e estrutura.
 
 ## Projetos
