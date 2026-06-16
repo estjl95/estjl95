@@ -1,16 +1,16 @@
-## Hi there 👋
+# José Estácio
 
-<!--
-**estjl95/estjl95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programação em Python, análise de dados, Machine Learning e pequenos projetos de backend.  
+Trabalho com simplicidade, clareza e estrutura.
 
-Here are some ideas to get you started:
+## Projetos
+- EuroMillions Master Wizard  
+- Análise de Dados em Python  
+- Regressão Linear  
+- Mini API em Flask  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Foco atual
+Aprofundar Python, ML e desenvolvimento backend.
+
+## Contacto
+estjl95@gmail.com
